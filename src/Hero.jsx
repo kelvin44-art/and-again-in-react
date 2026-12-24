@@ -5,6 +5,7 @@ import ProjectModal from './ProjectModal'
 import NavigationBar from './Navigation'
 import data from './assets/MockData'
 import CurrentWorkPlace from './CurrentWorkPlace'
+import SideBar from './SideBar'
 
 function Hero() {
 
@@ -30,6 +31,7 @@ function Hero() {
                 <source src={heroVideo} type="video/mp4" />
                 Your browser does not support the video tag.
         </video>
+        <SideBar/>
         <CurrentWorkPlace/>
         <NavigationBar handleClick={handleClick} isActive={isActive} />
         <WorkModal isActive={isActive} handleClickedProject={handleClickedProject}/>

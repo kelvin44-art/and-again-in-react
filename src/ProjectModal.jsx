@@ -13,7 +13,7 @@ function ProjectModal({currentProject, isProjectClicked, setIsProjectClicked }) 
     
   return active ? ( 
     // 1. Added 'flex flex-col' to stack header and content vertically
-    <section aria-label='modal' className='w-[95%] rounded-2xl md:w-[60%] xl:w-[60%] h-[85vh] md:h-[88vh] absolute left-1/2 -translate-x-1/2 -bottom-2 bg-blue-500 flex flex-col'>
+    <section aria-label='modal' className='w-[95%] rounded-2xl md:w-[60%] z-12 xl:w-[60%] h-[85vh] md:h-[88vh] absolute left-1/2 -translate-x-1/2 -bottom-2 bg-blue-500 flex flex-col'>
         
         {/* 2. Added 'shrink-0' so the header doesn't get compressed */}
         <div className='w-full h-[60px] shrink-0 rounded-t-2xl border-b flex justify-between items-center pl-5 pr-5'>

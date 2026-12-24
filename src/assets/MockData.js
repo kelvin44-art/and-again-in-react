@@ -47,6 +47,30 @@ const data = [
     roles: ["Creative Design", "Brand Design"],
     about: "TODO: Experiment summary.",
   },
+  {
+    id: "Podium",
+    title: "Porodium",
+    abbreviation: "PO",
+    team: coreTeam,
+    roles: ["Creative Design", "Brand Design"],
+    about: "TODO: Experiment summary.",
+  },
+  {
+    id: "Team",
+    title: "Team",
+    abbreviation: "TE",
+    team: coreTeam,
+    roles: ["Creative Design", "Brand Design"],
+    about: "TODO: Experiment summary.",
+  },
+  {
+    id: "MEl",
+    title: "MAde Me",
+    abbreviation: "DO",
+    team: coreTeam,
+    roles: ["Creative Design", "Brand Design"],
+    about: "TODO: Experiment summary.",
+  },
 ];
 
 export default data;

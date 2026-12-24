@@ -1,0 +1,30 @@
+.title::before,
+.title::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+.title::before{
+    background-color: rgba(0,0,0,0.637);
+    animation: typewriter 2s steps(10) forwards;
+}
+.title::after {
+    width: 0.125em;
+    background: teal;
+    animation: typewriter 2s steps(10) forwards,
+    blink 350ms steps(10) infinite;
+}
+
+@keyframes typewriter {
+    to {
+        left: 100%;
+    }
+}
+@keyframes blink {
+    to {
+        background: transparent;
+    }
+}
