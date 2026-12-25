@@ -8,7 +8,7 @@ const WorkModal = ({isActive, handleClickedProject}) =>{
         switch (state) {
             case 'Work':
                 return (
-                    <section className="h-[330px] overflow-y-scroll [scrollbar-width:none] z-1 w-[85%] bg-black/[0.637] shadow-[3px_3px_3px_rgba(23,22,22,0.462)] absolute left-1/2 -translate-x-1/2 bottom-14 md:bottom-7 z-1 md:w-[27%] rounded-t-xl text-white pt-8 backdrop-filter: blur(8px) pl-5  pr-5 flex flex-col gap-5">
+                    <section className="h-[330px] overflow-y-scroll [scrollbar-width:none] z-1 w-[85%] border-white/15 shadow-[0_1px_0_0_rgba(255,255,255,0.18)_inset,0_-1px_0_0_rgba(255,255,255,0.05)_inset,0_0_0_0.5px_rgba(0,0,0,0.25),0_24px_60px_rgba(0,0,0,0.22),0_6px_16px_rgba(0,0,0,0.12)] bg-gradient-to-b from-[rgba(26,26,30,0.8)] to-[rgba(12,12,14,0.8)]  absolute left-1/2 -translate-x-1/2 bottom-14 md:bottom-7 z-1 md:w-[27%] rounded-t-xl text-white pt-8 backdrop-filter: blur(8px) pl-5  pr-5 flex flex-col gap-5">
                         {
                             data.map(project => {
                                 return <Project key={project.abbreviation}  onClick={() => handleClickedProject(project.abbreviation)} title={project.title}  abbreviation={project.abbreviation}/>
@@ -49,8 +49,7 @@ const Project = ({abbreviation, title, role2, onClick}) =>{
                     </ul>
                 </div>
                 <span className="text-xs text-gray-400">2026</span>
-            </div>
-
+            </div> 
         </section>
     )
 }
